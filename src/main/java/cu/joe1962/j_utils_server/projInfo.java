@@ -12,7 +12,7 @@ public class projInfo {
 	// Lib constants:
 	private static final String TITLE = "j_utils_server";
 	private static final String VERSION = "1.0.0";
-	private static final String BUILD = "261215.01";
+	private static final String BUILD = "261217.01";
 
 	/**
 	 * @return the TITLE

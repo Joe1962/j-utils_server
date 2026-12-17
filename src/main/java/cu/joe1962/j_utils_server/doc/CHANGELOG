@@ -1,0 +1,8 @@
+CHANGELOG for j_utils_server:
+
+261217
+	Renamed docs folder to doc for consistency.
+	Added .gitignore, README.md.
+	Pushed to new parent repo on github.
+	Initial commit.
+
